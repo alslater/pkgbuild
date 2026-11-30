@@ -60,6 +60,7 @@ PKG_OPTIONS.clamav+=		milter
 PKG_OPTIONS.exim+=		saslauthd spf
 PKG_OPTIONS.ffmpeg+=		tools	# XXX: make default in pkgsrc
 PKG_OPTIONS.freeradius+=	-bdb	# no db4 support
+PKG_OPTIONS.gcc8+=		-gcc-fortran -gcc-objc -gcc-objc++	# only C/C++ needed (squid)
 PKG_OPTIONS.gearmand+=		-memcached
 PKG_OPTIONS.gnustep+=		fragile
 PKG_OPTIONS.graphviz+=		-perl	# XXX: multiarch
